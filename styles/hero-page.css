@@ -1,0 +1,294 @@
+.hero-page{
+  background-image: url(../images/hero-page-bg.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 160dvh;
+  color: white;
+  padding:10px;
+}
+
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  padding: 3%;
+  align-items: center;
+}
+
+.navbar h3{
+  font-weight: 400;
+  font-size: 28px;
+}
+
+.navbar ul li{
+  display: inline-block;
+  padding-left: 25px;
+  padding-right: 25px;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.cart{
+  position: relative;
+}
+
+.cart-no{
+  position: absolute;
+  right: 60;
+}
+
+.hero-page-content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero-page-content h1{
+font-weight: 400;
+font-size: 100px;
+text-align: center;
+
+}
+
+.hero-page-content p{
+font-weight: 400;
+font-size: 29px;
+text-align: center;
+width: 700px;
+}
+
+.search-input{
+  width: 400px;
+  padding: 25px 15px;
+  border: solid 1px white;
+  border-radius: 50px;
+  background-color: transparent;
+  margin-top: 10px;
+  color: white;
+  font-size: 20px;
+}
+
+.search-input::placeholder{
+  color: white; 
+  font-size: 20px;
+  letter-spacing: 1px;
+  word-spacing: 1px;
+  position: relative;
+}
+
+.search-icon{
+  width: 50px;
+  position: absolute;
+  top: 743;
+  left: 1040;
+}
+
+@media (max-width:1440px) {
+  .hero-page{
+    height: 160dvh;
+  }
+  .navbar{
+    padding: 5%;
+  }
+  .navbar h3{
+    font-size: 30px;
+  }
+  .navbar ul li{
+    font-size: 20px;
+  }
+  .cart-no{
+    right: 76;
+  }
+  .hero-page-content h1{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: 900;
+  }
+  .hero-page-content p{
+  font-weight: 200;
+  font-size: 25px;
+  }
+  .search-input{
+    width: 500px;
+    padding-left: 20px;
+    color: white;
+    font-size: 20px;
+  }
+  .search-input::placeholder{
+    font-size: 20px;
+  }
+  .search-icon{
+    width: 55px;
+    top: 642;
+    left: 905;
+  } 
+
+}
+
+@media (max-width:1024px) {
+  .hero-page{
+    background-size: cover;
+    height: 100dvh;
+  }
+  .navbar{
+    padding-top: 1%;
+    padding-bottom: 0.5%;
+    padding-left: 7%;
+    padding-right: 7%;
+
+  }
+  .navbar ul li{
+    font-size: 16px;
+  }
+  .cart-no{
+    right: 73;
+  }
+  .hero-page-content h1{
+  font-size: 70px;
+  }
+ 
+  .hero-page-content p{
+  font-size: 23px;
+  width: 700px;
+  margin-top: 2px;
+  }
+
+  .search-input{
+    width: 400px;
+    padding: 15px 20px;
+    margin-top: 0;
+    font-size: 16px;
+  }
+
+  .search-input::placeholder{
+    font-size: 16px;
+  }
+  .search-icon{
+    width: 43px;
+    top: 397;
+    left: 663;
+  } 
+}
+
+@media (max-width:768px) {
+  .hero-page{
+    height: 110dvh;
+  }
+
+
+  .navbar{
+    padding-top: 1%;
+    padding-bottom: 3%;
+    padding-left: 4%;
+    padding-right: 4%;
+
+  }
+
+  .navbar h3{
+    font-size: 20px;
+  }
+
+  .navbar ul li{
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 12px;
+  }
+ 
+  .cart{
+    width: 25px;
+  }
+
+  .cart-no{
+    width: 15px;
+    right: 35;
+  }
+  .hero-page-content h1{
+    font-weight: 900;
+    font-size: 50px;
+  }
+    
+  .hero-page-content p{
+    font-size: 15px;
+    width: 400px;
+  }
+    
+  .search-input{
+    width: 250px;
+    padding: 10px 15px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .search-input::placeholder{
+    font-size: 12px;
+  } 
+  .search-icon{
+    width: 27px;
+    top: 314;
+    left: 476;
+  } 
+}
+
+@media (max-width:320px) {
+  .hero-page{
+    background-size: cover;
+    background-position: right;
+    height: 100dvh;
+  }
+
+  .navbar{
+    padding-top: 1%;
+    padding-bottom: 3%;
+    padding-left: 1%;
+    padding-right: 1%;
+    }
+    
+  .navbar h3{
+    font-size: 16px;
+  }
+      
+  .navbar ul{
+    margin: 0;
+    padding: 0;
+  }
+  .navbar ul li{
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 10px;
+  }
+  
+  .cart{
+    width: 22px;
+  }
+
+  .cart-no{
+    width: 12px;
+    right: 10;
+  }
+
+  .hero-page-content h1{
+    font-weight: 900;
+    font-size: 35px;
+  }
+
+  .hero-page-content p{
+    font-size: 13px;
+    width: 200px;
+  }
+    
+  .search-input{
+    width: 190px;
+    font-size: 11px;
+  }
+
+  .search-input::placeholder{
+    font-size: 11px;
+  }  
+
+   .search-icon{
+    width: 27px;
+    top: 338;
+    left: 222;
+  } 
+}
+

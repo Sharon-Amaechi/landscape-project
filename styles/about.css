@@ -1,0 +1,154 @@
+.about-us-section{
+  height: 50dvh;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-top: 5%;
+  padding-left: 2%;
+}
+
+.about-us-section h3{
+  font-size: 50px;
+  font-weight: 500;
+  width: 200;
+}
+.item-perks{
+  width: 300;
+}
+.about-us-subheading{
+  font-size: 24px;
+  font-weight: 600;
+}
+
+#about-us-subheading{
+  font-size: 24px;
+  font-weight: 600;
+  }
+.reason{
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+}
+#reason{
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.item-perks span{
+  color: orangered;
+  font-size: 14px;
+  padding-right:15px;
+}
+
+@media (max-width:1024px) {
+  .about-us-section h3{
+    font-size: 40px;
+  }
+  .item-perks{
+    width: 200;
+    }
+  .about-us-subheading{
+    font-size: 19px;
+  }
+  .reason{
+    font-size: 15px;
+  }
+  .item-perks span{
+    font-size: 13px;
+    padding-right:15px;
+  } 
+
+  #about-us-subheading{
+  font-size: 19px;
+  font-weight: 600;
+  margin-top: 0px;
+  margin-bottom: 15px;
+  }
+#reason{
+  font-size: 15px;
+  width: 170px;
+}
+}
+
+@media (max-width:768px) {
+.about-us-section{
+  height: 50dvh;
+}
+.about-us-section h3{
+  font-size: 30px;
+  width: 150;
+  padding-right: 30px;
+  }
+  .item-perks{
+    width: 250;
+  }
+
+.about-us-subheading{
+  font-size: 17px;
+} 
+#about-us-subheading{
+  font-size: 17px;
+  margin-top: 0;
+  margin-bottom: 0;
+  } 
+
+.reason{
+  font-size: 13px;
+  width: 150px;
+}
+
+#reason{
+  font-size: 13px;
+  width: 200px;
+  padding-top: 0;
+  padding-bottom: 20px;
+}
+}
+
+@media (max-width:320px) {
+  .about-us-section{
+  height: 150dvh;
+  flex-direction: column;
+}
+
+.about-us-section h3{
+  font-size: 30px;
+  width: 250;
+  text-align: center;
+}
+.item-perks{
+  width: 300;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.about-us-subheading{
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+#about-us-subheading{
+  font-size: 18px;
+  margin-bottom: 5px;
+  }
+.reason{
+  font-size: 12px;
+  margin-top: 0;
+}
+#reason{
+  font-size: 12px;
+  margin-top: 0;
+}
+
+.info-arrow{
+  display: flex;
+  margin-bottom: 20px;
+}
+.item-perks span{
+  font-size: 11px;
+
+}
+}

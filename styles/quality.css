@@ -1,0 +1,217 @@
+.quality-page{
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  padding-right: 30px;
+  align-items: center;
+  gap: 150px;
+  height: 120vh;
+
+}
+.image-container{
+  width:700px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border-radius: 20px;
+  border-top-left-radius: 0; 
+  border-bottom-left-radius: 0;
+}
+.image-container img{
+  width: 100%; 
+  border-radius: 20px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  position: relative;
+  z-index: 3;
+}
+
+.image-container::before{
+  content: '';
+  position: absolute;
+  top: -50;
+  left: 0;
+  width: 80%;
+  height: 100%;
+  background-color: rgb(247,247,247); 
+  border-radius: 20px;
+  z-index: 1;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+
+}
+
+.image-container::after{
+  content: '';
+  position: absolute;
+  top: 70;
+  left: 200;
+  width: 80%;
+  height: 60%;
+  background-color: rgb(247,247,247); 
+  border-radius: 20px;
+  z-index: 2;
+}
+
+
+.quality-page-right{
+  width: 550px;
+  margin-right: 150px;
+}
+
+.experience{
+  font-size: 18px;
+  color: orangered;
+}
+
+.quality-page-right h3{
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.quality-page-right p{
+  font-size: 18px;
+}
+
+.quality-page-right span{
+  color: orangered;
+  padding-right: 15px;
+}
+
+@media (max-width:1024px) {
+ .quality-page{
+  height: 100vh;
+
+}
+
+.image-container{
+  width:800px;
+} 
+  
+.image-container::before{
+  top: -40;
+  
+  }
+  
+
+.image-container::after{
+  top: 60;
+  left: 120;
+  height: 70%;
+}
+
+.experience{
+  font-size: 14px;
+}
+
+.quality-page-right h3{
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+.quality-page-right p{
+  font-size: 15px;
+  line-height: 20px;
+  padding-bottom: 20px;
+}
+
+.quality-page-right span{
+  padding-right: 15px;
+} 
+}
+
+@media (max-width:768px) {
+ .quality-page{
+  height: 100vh;
+}
+
+.image-container{
+  width:1000px;
+} 
+  
+.image-container::before{
+  top: -30;
+}
+.image-container::after{
+  top: 50;
+  left: 100;
+  height: 70%;
+}
+
+.quality-page-right{
+  width: 550px;
+  margin-right: 50px;
+}
+.experience{
+  font-size: 16px;
+  padding: 0;
+  margin: 0;
+}
+
+.quality-page-right h3{
+  font-size: 35px;
+  margin: 0 0;
+}
+
+.quality-page-right p{
+  font-size: 10px;
+  margin-bottom: 0;
+}
+
+.quality-page-right span{
+  padding-right: 15px;
+  font-size: 15px;
+} 
+}
+
+@media (max-width:320px) {
+  .quality-page{
+  flex-direction: column;
+  justify-content: start;
+  padding-right: 0px;
+  align-items: center;
+  gap: 10px;
+  height: 130vh;
+
+}
+.image-container{
+  width:250px;
+  margin-top: 130px;
+  margin-left: -65px;
+}
+
+.image-container::before{
+  top: -25;
+}
+
+.image-container::after{
+  top: 40;
+  left: 80;
+  width: 80%;
+  height: 70%;
+}
+
+
+.quality-page-right{
+  width: 250px;
+  margin-right: 0px;
+  margin-bottom: 40px;
+}
+
+.experience{
+  font-size: 5px;
+  margin-top: 60px;
+}
+
+.quality-page-right h3{
+  font-size: 25px;
+}
+
+.quality-page-right p{
+  font-size: 13px;
+}
+
+.quality-page-right span{
+  padding-right: 15px;
+}
+
+}
